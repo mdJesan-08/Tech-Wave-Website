@@ -45,7 +45,48 @@ body {
     background: rgba(35, 14, 61, 1);
     max-width: 1600px;
     margin: 0 auto;
+    border: 1px solid salmon;
 }
+
+
+/* hero-section starts here  */
+header .hero {
+    background-image: url(../B13-A02-TechWave/assets/hero-bg.png);
+    border: 1px solid salmon;
+    position: relative;
+    height: 500px;
+}
+.hero-circle , .microphone{
+  position: absolute;      /* or fixed */
+  top: 50%;
+  left: 50%;
+  
+  transform: translate(-50%, -50%);
+}
+
+.hero button {
+    position: absolute;  
+    width: 75px;
+    height: 38px;
+    padding: 8px 16px;
+    border-radius: 1000px;
+    background:  rgba(0, 255, 136, 1);
+    color: rgba(26, 11, 46, 1);
+
+    font-family: Inter;
+    font-style: Semi Bold;
+    font-size: 18px;
+    font-weight: 600;
+    top: 18%;
+    left: 57%;
+    cursor: pointer;
+    transition: transform 2s ease;
+}
+button:hover {
+  transform: scale(3);
+}
+
+
 
 
 /* why choose techwave */

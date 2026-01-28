@@ -49,6 +49,7 @@ footer {
     background-image: url(../B13-A02-TechWave/assets/Image.png);
     margin: 40px 2vw;
     padding: 0px;
+    background-size: cover;
 }
 footer > img {
     width: 50%;
