@@ -1,5 +1,21 @@
 /* max to max till 576px i will apply this */
 @media screen and (max-width: 576px) {
+
+
+    /* why choose section  */
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: repeat(5,300px);
+        gap: 10px;
+        border: 5px solid salmon;
+        padding: 2vw;
+}
+.grid-container div{
+    grid-row: span 1;
+    grid-column:span 1 ;
+}
+    /* main section */
     main {
         gap: 30px;
     }
