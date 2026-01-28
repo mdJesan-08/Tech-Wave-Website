@@ -1,0 +1,133 @@
+/* * inter font  */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+/* global font */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+
+    color: #FFFFFF;
+}
+
+/* shared styles */
+.big-font {
+    font-style: Bold;
+    font-size: 3rem;
+    font-weight: 700;
+} 
+.medium-font {
+    font-style: Bold;
+    font-size: 24px;
+    font-weight: 700;
+}
+.small-font {
+    font-size: 1rem;
+}
+
+
+.display-flex {
+    display: flex;
+}
+
+.green-font {
+    color: rgba(0, 255, 136, 1);
+}
+.highlight-color {
+    background: rgba(53, 17, 101, 0.4);
+}
+
+body {
+    background: rgba(35, 14, 61, 1);
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+
+
+
+
+/* meet the host section */
+
+
+section > h2 {
+    text-align: center;
+    font-size: clamp(5px, 5vw, 3rem);
+}
+
+.meet-the-host {
+    border-radius: 40px;
+
+    /* border: 5px solid red; */
+    border: 2px solid black;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.alex {
+    padding: 40px;
+    justify-content: space-between;
+    gap: 24px;
+    align-items: center;
+    /* border: 3px solid black; */
+}
+.alex img {
+    width: 100%;
+}
+
+.description {
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+    /* border: 3px solid black; */
+}
+
+
+/* featured section */
+.card {
+    max-width: 380px;
+}
+.card iframe {
+    width: 380px;
+    height: 214px;
+    border-radius: 24px 24px 0px 0px;
+    border: 2px solid black;
+}
+
+.featured {
+    flex-direction: column;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 120px auto;
+    border: 5px solid salmon;
+}
+.card-section {
+    gap: 30px;
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    align-items: center;
+}
+.card-description {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 24px;
+    border-radius:  24px;
+    border: 5px solid salmon;
+
+}
+
+.time {
+    gap: 5px;
+}
+main {
+     border: 5px solid salmon;
+}
+
+
+

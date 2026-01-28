@@ -1,0 +1,26 @@
+/* max to max till 576px i will apply this */
+@media screen and (max-width: 576px) {
+ 
+    .alex {
+        flex-direction: column;
+    }
+
+    .alex img {
+         width: 50%;
+    }
+    .description 
+     {
+        text-align: center;
+    }
+    .meet-the-host {
+        border-radius: 40px;
+        max-width: 1200px;
+        margin: 0 5vw;
+    }
+    .card-section {
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+}
